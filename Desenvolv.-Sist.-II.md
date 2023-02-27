@@ -83,5 +83,6 @@ Para realizar o cadastro de uma nova lanchonete no menu principal do sistema, te
 [especificacao_caso_de_uso_aula.xlsx](https://github.com/sofiagoncalves17/Desenvolv.-Sist.-II/files/10844884/especificacao_caso_de_uso_aula.xlsx)
 
 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
-[especificacao_caso_de_uso_aula.pdf](https://github.com/sofiagoncalves17/Desenvolv.-Sist.-II/files/10844892/especificacao_caso_de_uso_aula.pdf)
+![Caso_de_uso_Mack_off-line](https://user-images.githubusercontent.com/83477861/221705138-052923db-6a97-4d9e-830b-bd72a007eb0a.jpeg)
+
 
