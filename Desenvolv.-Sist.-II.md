@@ -79,5 +79,9 @@ Na interface de login do usuário, o sistema irá requisitar TIA ou DRT para alu
 Cadastrar lanchonete;
 Para realizar o cadastro de uma nova lanchonete no menu principal do sistema, terá um ícone na aba Cadastro, de Cadastrar Lanchonete, quando o funcionário selecionar está opção, o sistema exibirá um formulário para o usuário preencher as informações básicas da lanchonete, como nome, endereço, telefone e horário de funcionamento. O usuário preenche os campos do formulário e clica no botão "Enviar", o sistema verifica se todas as informações obrigatórias foram fornecidas corretamente, com isso armazena as informações da lanchonete no banco de dados e exibe uma mensagem de confirmação para o usuário, informando que a lanchonete foi registrada com sucesso. Sendo assim, a lanchonete é exibida na lista de lanchonetes registradas no sistema.
 
-[especificacao_caso_de_uso_aula.pdf](https://github.com/sofiagoncalves17/Desenvolv.-Sist.-II/files/10844883/especificacao_caso_de_uso_aula.pdf)
+3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 [especificacao_caso_de_uso_aula.xlsx](https://github.com/sofiagoncalves17/Desenvolv.-Sist.-II/files/10844884/especificacao_caso_de_uso_aula.xlsx)
+
+4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+[especificacao_caso_de_uso_aula.pdf](https://github.com/sofiagoncalves17/Desenvolv.-Sist.-II/files/10844892/especificacao_caso_de_uso_aula.pdf)
+
