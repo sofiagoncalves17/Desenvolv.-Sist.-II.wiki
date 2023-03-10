@@ -14,6 +14,7 @@ Modelo de Domínio:
 3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
 
 Pagamento:
+
 Contexto: Clientes precisam realizar o pagamento dos itens escolhidos no carrinho.
 Problema: Os clientes após selecionarem os produtos que desejam comprar na lanchonete escolhida devem realizar o pagamento utilizando o método de melhor opção para o usuário, o pagamento requer um conjunto de passos que sejam de fácil visualização e entendimento.
 Fatores:
